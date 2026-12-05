@@ -1,0 +1,7 @@
+# Track Java sources under campusTour and this shared ignore file.
+/*
+!/.gitignore
+!/campusTour/
+/campusTour/**
+!/campusTour/**/
+!/campusTour/**/*.java
